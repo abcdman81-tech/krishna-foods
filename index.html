@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Krishna Foods - Premium Snacks</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #0f0f0f;
+    color: white;
+}
+
+/* Navbar */
+nav {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    background: rgba(0,0,0,0.8);
+    backdrop-filter: blur(10px);
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    z-index: 1000;
+}
+nav a {
+    color: #ffd700;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+/* Hero */
+.hero {
+    height: 100vh;
+    background: url('https://images.unsplash.com/photo-1601050690597-df0568f70950') center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.hero-content {
+    background: rgba(0,0,0,0.6);
+    padding: 40px;
+    border-radius: 15px;
+}
+.hero h1 {
+    font-size: 50px;
+}
+.hero button {
+    margin-top: 20px;
+    padding: 12px 30px;
+    background: #ffd700;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Sections */
+section {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+/* Menu */
+.menu {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.card {
+    background: #1c1c1c;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 15px;
+    width: 280px;
+    transition: 0.4s;
+}
+.card:hover {
+    transform: translateY(-10px);
+}
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+.card h3 {
+    color: #ffd700;
+}
+
+/* Order */
+.order {
+    background: #1a1a1a;
+}
+.order button {
+    padding: 12px 25px;
+    background: #25d366;
+    border: none;
+    color: white;
+    font-size: 16px;
+}
+
+/* Testimonials */
+.testimonial {
+    max-width: 600px;
+    margin: auto;
+    font-style: italic;
+}
+
+/* Contact */
+.contact {
+    background: #111;
+}
+
+/* Footer */
+footer {
+    background: black;
+    padding: 20px;
+}
+
+/* Floating Buttons */
+.whatsapp, .call {
+    position: fixed;
+    right: 20px;
+    padding: 15px;
+    border-radius: 50%;
+    color: white;
+    text-decoration: none;
+}
+.whatsapp { bottom: 80px; background: #25d366; }
+.call { bottom: 20px; background: #ff6b00; }
+
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>Krishna Foods</h2>
+    <div>
+        <a href="#menu">Menu</a>
+        <a href="#order">Order</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- Hero -->
+<div class="hero">
+    <div class="hero-content">
+        <h1>Premium Street Snacks</h1>
+        <p>Samosa • Kachori • Jalebi</p>
+        <button onclick="orderNow()">Order Now</button>
+    </div>
+</div>
+
+<!-- Menu -->
+<section id="menu">
+    <h2>Our Specialties</h2>
+    <div class="menu">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950">
+            <h3>Samosa</h3>
+            <p>Crispy outside, spicy inside</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1625944193065-6b3d89c4a2d6">
+            <h3>Kachori</h3>
+            <p>Rich & flavorful filling</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1627308595229-7830a5c91f9f">
+            <h3>Jalebi</h3>
+            <p>Hot & juicy sweetness</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Order -->
+<section id="order" class="order">
+    <h2>Order Now</h2>
+    <p>Fast delivery & fresh taste</p>
+    <button onclick="orderNow()">Order on WhatsApp</button>
+</section>
+
+<!-- Testimonials -->
+<section>
+    <h2>What Customers Say</h2>
+    <p class="testimonial">"Best samosa in town! Always fresh and tasty."</p>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>📞 +91 98765 43210</p>
+    <p>📍 Latur, Maharashtra</p>
+    <p>Open: 8 AM – 10 PM</p>
+</section>
+
+<footer>
+    <p>© 2026 Krishna Foods | Premium Taste</p>
+</footer>
+
+<a href="https://wa.me/919876543210" class="whatsapp">💬</a>
+<a href="tel:9876543210" class="call">📞</a>
+
+<script>
+function orderNow() {
+    window.location.href = "https://wa.me/919876543210?text=Hi Krishna Foods, I want to order snacks";
+}
+</script>
+
+</body>
+</html>
